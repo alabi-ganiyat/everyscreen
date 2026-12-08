@@ -1,0 +1,26 @@
+@import "@everyscreen/ui/panel.css";
+
+/* themeColors: true gives the iframe Figma's theme tokens. */
+:root {
+  --es-font: Inter, ui-sans-serif, system-ui, sans-serif;
+  --es-bg: var(--figma-color-bg, #fff);
+  --es-surface: var(--figma-color-bg-secondary, #f5f5f5);
+  --es-text: var(--figma-color-text, #000);
+  --es-muted: var(--figma-color-text-secondary, #666);
+  --es-border: var(--figma-color-border, #e6e6e6);
+  --es-accent: var(--figma-color-bg-brand, #0d99ff);
+  --es-accent-text: var(--figma-color-text-onbrand, #fff);
+  --es-danger: var(--figma-color-text-danger, #f24822);
+  --es-checker: var(--figma-color-bg-tertiary, #e6e6e6);
+  --es-radius: 5px;
+  --es-preview-height: 260px;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+#root {
+  height: 100%;
+}

@@ -1,0 +1,11 @@
+@import "@everyscreen/ui/panel.css";
+
+html,
+body {
+  margin: 0;
+  width: 360px;
+}
+
+:root {
+  --es-preview-height: 220px;
+}

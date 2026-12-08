@@ -1,0 +1,17 @@
+{
+  "name": "@everyscreen/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p . && vite build",
+    "watch": "vite build --watch"
+  },
+  "dependencies": {
+    "@everyscreen/ui": "*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "vite": "^8.4.2"
+  }
+}

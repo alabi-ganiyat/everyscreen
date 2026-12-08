@@ -1,0 +1,24 @@
+@import "@framer/plugin/framer.css";
+@import "@everyscreen/ui/panel.css";
+
+/* Map Framer's theme tokens (light/dark follow the editor). */
+:root {
+  --es-font: Inter, ui-sans-serif, system-ui, sans-serif;
+  --es-bg: var(--framer-color-bg);
+  --es-surface: var(--framer-color-bg-secondary);
+  --es-text: var(--framer-color-text);
+  --es-muted: var(--framer-color-text-secondary);
+  --es-border: var(--framer-color-divider);
+  --es-accent: var(--framer-color-tint);
+  --es-accent-text: #fff;
+  --es-checker: var(--framer-color-bg-tertiary);
+  --es-radius: 8px;
+  --es-preview-height: 240px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}

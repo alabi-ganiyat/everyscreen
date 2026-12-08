@@ -1,0 +1,261 @@
+/*
+ * Theme with these variables; each host maps its own tokens onto them
+ * (Figma --figma-color-*, Framer --framer-color-*, …). Hosts that do should
+ * set <html data-es-theme="host"> so the automatic dark mode below stays out
+ * of the way.
+ */
+:root {
+  --es-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif;
+  --es-bg: #ffffff;
+  --es-surface: #f4f4f5;
+  --es-text: #18181b;
+  --es-muted: #71717a;
+  --es-border: #d4d4d8;
+  --es-accent: #2f6fed;
+  --es-accent-text: #ffffff;
+  --es-danger: #c0362c;
+  --es-checker: #e4e4e7;
+  --es-radius: 6px;
+  --es-preview-height: 240px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-es-theme]) {
+    --es-bg: #1c1c1f;
+    --es-surface: #27272a;
+    --es-text: #f4f4f5;
+    --es-muted: #a1a1aa;
+    --es-border: #3f3f46;
+    --es-checker: #333338;
+  }
+}
+
+.es-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  font: 12px/1.4 var(--es-font);
+  color: var(--es-text);
+  background: var(--es-bg);
+  position: relative;
+}
+
+.es-panel * {
+  box-sizing: border-box;
+}
+
+.es-preview {
+  height: var(--es-preview-height);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background-color: var(--es-surface);
+  border-bottom: 1px solid var(--es-border);
+}
+
+.es-checker {
+  background-image:
+    linear-gradient(45deg, var(--es-checker) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--es-checker) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--es-checker) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--es-checker) 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.es-canvas {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.es-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 14px 4px;
+}
+
+.es-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.es-label {
+  font-weight: 500;
+  color: var(--es-muted);
+}
+
+.es-row {
+  display: flex;
+  gap: 10px;
+}
+
+.es-select {
+  width: 100%;
+  height: 30px;
+  padding: 0 6px;
+  font: inherit;
+  color: inherit;
+  background: var(--es-bg);
+  border: 1px solid var(--es-border);
+  border-radius: var(--es-radius);
+}
+
+.es-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.es-swatch {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--es-border);
+  cursor: pointer;
+}
+
+.es-swatch[aria-checked="true"] {
+  outline: 2px solid var(--es-accent);
+  outline-offset: 2px;
+}
+
+.es-seg {
+  display: flex;
+  height: 30px;
+  padding: 2px;
+  gap: 2px;
+  background: var(--es-surface);
+  border-radius: var(--es-radius);
+}
+
+.es-seg-btn {
+  flex: 1;
+  font: inherit;
+  color: var(--es-muted);
+  background: transparent;
+  border: 0;
+  border-radius: calc(var(--es-radius) - 2px);
+  cursor: pointer;
+}
+
+.es-seg-btn[aria-pressed="true"] {
+  color: var(--es-text);
+  background: var(--es-bg);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+}
+
+.es-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.es-source {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px dashed var(--es-border);
+  border-radius: var(--es-radius);
+}
+
+.es-source-text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.es-muted {
+  color: var(--es-muted);
+}
+
+.es-btn {
+  height: 30px;
+  padding: 0 12px;
+  font: inherit;
+  font-weight: 500;
+  color: var(--es-text);
+  background: var(--es-bg);
+  border: 1px solid var(--es-border);
+  border-radius: var(--es-radius);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.es-btn:hover:not(:disabled) {
+  background: var(--es-surface);
+}
+
+.es-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.es-btn-primary {
+  height: 34px;
+  color: var(--es-accent-text);
+  background: var(--es-accent);
+  border-color: transparent;
+}
+
+.es-btn-primary:hover:not(:disabled) {
+  background: var(--es-accent);
+  filter: brightness(1.08);
+}
+
+.es-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+  padding: 10px 14px 14px;
+}
+
+.es-status:empty {
+  display: none;
+}
+
+.es-status {
+  margin: 0;
+}
+
+.es-status[data-tone="error"] {
+  color: var(--es-danger);
+}
+
+.es-size {
+  margin: 0;
+  text-align: center;
+  color: var(--es-muted);
+}
+
+.es-dragging::after {
+  content: "Drop image";
+  position: absolute;
+  inset: 6px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--es-accent);
+  background: color-mix(in srgb, var(--es-bg) 85%, transparent);
+  border: 2px dashed var(--es-accent);
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.es-panel :focus-visible {
+  outline: 2px solid var(--es-accent);
+  outline-offset: 1px;
+}

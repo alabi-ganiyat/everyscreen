@@ -1,0 +1,17 @@
+{
+  "name": "everyscreen",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "tsc -p packages/devices && tsc -p packages/engine && tsc -p packages/ui && tsc -p apps/web && tsc -p apps/extension && tsc -p apps/figma/tsconfig.code.json && tsc -p apps/figma/tsconfig.ui.json && tsc -p apps/framer && tsc -p apps/canva"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

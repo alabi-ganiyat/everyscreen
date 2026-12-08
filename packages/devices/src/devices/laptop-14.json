@@ -1,0 +1,13 @@
+{
+  "id": "laptop-14",
+  "name": "Laptop 14in",
+  "category": "laptop",
+  "screen": { "width": 3024, "height": 1964, "radius": 20 },
+  "bezel": { "top": 90, "right": 56, "bottom": 112, "left": 56 },
+  "frame": { "thickness": 12, "radius": 64 },
+  "base": { "height": 92, "overhang": 190, "scoopWidth": 540, "scoopDepth": 30 },
+  "finishes": [
+    { "id": "graphite", "name": "Graphite", "frame": "#2e2f33", "bezel": "#060607", "base": "#3a3b40" },
+    { "id": "silver", "name": "Silver", "frame": "#c9cbcf", "bezel": "#060607", "base": "#d6d8db" }
+  ]
+}

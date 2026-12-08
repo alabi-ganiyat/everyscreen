@@ -1,0 +1,6 @@
+{
+  "id": "48f50b",
+  "name": "EveryScreen",
+  "modes": ["canvas", "editImage"],
+  "icon": "/icon.svg"
+}

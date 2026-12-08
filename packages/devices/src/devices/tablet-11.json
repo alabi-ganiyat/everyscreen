@@ -1,0 +1,17 @@
+{
+  "id": "tablet-11",
+  "name": "Tablet 11in",
+  "category": "tablet",
+  "screen": { "width": 1668, "height": 2388, "radius": 60 },
+  "bezel": { "top": 92, "right": 92, "bottom": 92, "left": 92 },
+  "frame": { "thickness": 22, "radius": 174 },
+  "buttons": [
+    { "side": "top", "offset": 1380, "length": 170, "depth": 8 },
+    { "side": "right", "offset": 320, "length": 150, "depth": 8 },
+    { "side": "right", "offset": 500, "length": 150, "depth": 8 }
+  ],
+  "finishes": [
+    { "id": "graphite", "name": "Graphite", "frame": "#3a3b3f", "bezel": "#050506" },
+    { "id": "silver", "name": "Silver", "frame": "#d9dadc", "bezel": "#050506" }
+  ]
+}

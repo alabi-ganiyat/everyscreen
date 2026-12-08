@@ -1,0 +1,18 @@
+{
+  "id": "phone-punch-hole",
+  "name": "Phone, punch-hole camera",
+  "category": "phone",
+  "screen": { "width": 1080, "height": 2400, "radius": 110 },
+  "bezel": { "top": 38, "right": 34, "bottom": 42, "left": 34 },
+  "frame": { "thickness": 20, "radius": 166 },
+  "cutout": { "shape": "circle", "diameter": 78, "top": 40 },
+  "buttons": [
+    { "side": "right", "offset": 560, "length": 270, "depth": 9 },
+    { "side": "right", "offset": 920, "length": 160, "depth": 9 }
+  ],
+  "finishes": [
+    { "id": "obsidian", "name": "Obsidian", "frame": "#232427", "bezel": "#030303" },
+    { "id": "mist", "name": "Mist", "frame": "#c7ccd1", "bezel": "#030303" },
+    { "id": "moss", "name": "Moss", "frame": "#5d6b55", "bezel": "#030303" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "phone-island-large",
+  "name": "Phone large, island cutout",
+  "category": "phone",
+  "screen": { "width": 1290, "height": 2796, "radius": 180 },
+  "bezel": { "top": 56, "right": 56, "bottom": 56, "left": 56 },
+  "frame": { "thickness": 28, "radius": 264 },
+  "cutout": { "shape": "pill", "width": 375, "height": 110, "top": 36 },
+  "buttons": [
+    { "side": "left", "offset": 430, "length": 100, "depth": 10 },
+    { "side": "left", "offset": 630, "length": 210, "depth": 10 },
+    { "side": "left", "offset": 890, "length": 210, "depth": 10 },
+    { "side": "right", "offset": 720, "length": 330, "depth": 10 }
+  ],
+  "finishes": [
+    { "id": "graphite", "name": "Graphite", "frame": "#3a3b3f", "bezel": "#050506" },
+    { "id": "silver", "name": "Silver", "frame": "#d9dadc", "bezel": "#050506" },
+    { "id": "sand", "name": "Sand", "frame": "#c9b8a0", "bezel": "#050506" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@everyscreen/canva",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch --mode development & vite preview --port 8080 --strictPort",
+    "build": "tsc -p . && vite build"
+  },
+  "dependencies": {
+    "@canva/asset": "^2.4.0",
+    "@canva/design": "^2.14.0",
+    "@canva/intents": "^2.9.0",
+    "@canva/platform": "^2.2.3",
+    "@everyscreen/ui": "*"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
